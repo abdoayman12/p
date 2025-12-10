@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>special design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalin.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <span class="up"><i class="fas fa-angle-double-up fa-2x"></i></span>
+    <!-- start setting box  -->
+    <div class="setting-box">
+        <i class="fas fa-list list"></i>
+        <div class="setting-container">
+            <div class="optoin-box">
+                <h4>colors</h4>
+                <ul class="colors">
+                    <li class="active" data-color="#ff9800"></li>
+                    <li data-color="#e91e63"></li>
+                    <li data-color="#009688"></li>
+                    <li data-color="#03a9f4"></li>
+                    <li data-color="#4caf50"></li>
+                </ul>
+            </div>
+            <div class="optoin-box">
+                <h4>random background</h4>
+                <div class="btns">
+                    <span class="yes active" data-randback="yes">yes</span>
+                    <span class="no" data-randback="no">no</span>
+                </div>
+            </div>
+            <div class="optoin-box">
+                <h4>show bullets</h4>
+                <div class="bullets-btns">
+                    <span class="yes active" data-bullets="yes">yes</span>
+                    <span class="no" data-bullets="no">no</span>
+                </div>
+            </div>
+            <div class="optoin-box">
+                <h4>scroll nav</h4>
+                <div class="nav-btns">
+                    <span class="yes active" data-scroll="yes">yes</span>
+                    <span class="no" data-scroll="no">no</span>
+                </div>
+            </div>
+            <button class="reset">reset options</button>
+        </div>
+    </div>
+    <!-- end setting box  -->
+    <!-- start nav bullets -->
+    <div class="bullets">
+        <div class="bullet" data-section="about-us">
+            <div class="toolip">about us</div>
+        </div>
+        <div class="bullet" data-section="skills">
+            <div class="toolip">our skills</div>
+        </div>
+        <div class="bullet" data-section="gallary">
+            <div class="toolip">our gallary</div>
+        </div>
+        <div class="bullet" data-section="time-line">
+            <div class="toolip">time line</div>
+        </div>
+        <div class="bullet" data-section="features">
+            <div class="toolip">our features</div>
+        </div>
+        <div class="bullet" data-section="testimonials">
+            <div class="toolip">testimonials</div>
+        </div>
+        <div class="bullet" data-section="contact">
+            <div class="toolip">contact us</div>
+        </div>
+    </div>
+    <!-- end nav bullets -->
+    <!-- start landing -->
+    <div class="landing-page" id="landing">
+        <div class="over-lay"></div>
+        <div class="container">
+            <div class="header-page">
+                <div class="logo">special design</div>
+                <div class="mega-links">
+                    <ul class="links">
+                        <li><a href="#landing" class="active">landing</a></li>
+                        <li><a href="#about">about</a></li>
+                        <li><a href="#skills">skills</a></li>
+                        <li><a href="#gallary">gallary</a></li>
+                        <li><a href="#timeline">timeline</a></li>
+                        <li><a href="#features">features</a></li>
+                        <li><a href="#testimonials">testimonials</a></li>
+                    </ul>
+                    <button class="toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="intro-text">
+            <h1>we are <span>creative</span> agence</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Commodi delectus, recusandae amet atque ad veniam obcaecati nobis quibusdam? Quas, repudiandae.</p>
+        </div>
+    </div>
+    <!-- end landing -->
+    <!-- start about us -->
+    <div class="container">
+        <div class="about-us" id="about">
+            <div class="info">
+                <h2>about us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut blanditiis in ipsum deserunt, animi fugiat ea, cupiditate iusto non voluptate rem ratione nobis. Minima ut amet illo cumque nobis recusandae.</p>
+            </div>
+            <div class="image-box">
+                <img src="image/about.png" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- end about us -->
+    <!-- start our skills -->
+    <div class="skills" id="skills">
+        <div class="container">
+            <h2>our skills</h2>
+            <div class="skills-box">
+                <div class="name">html</div>
+                <div class="prog">
+                    <span data-width="80%"></span>
+                </div>
+            </div>
+            <div class="skills-box">
+                <div class="name">css</div>
+                <div class="prog">
+                    <span data-width="85%"></span>
+                </div>
+            </div>
+            <div class="skills-box">
+                <div class="name">javascript</div>
+                <div class="prog">
+                    <span data-width="90%"></span>
+                </div>
+            </div>
+            <div class="skills-box">
+                <div class="name">python</div>
+                <div class="prog">
+                    <span data-width="65%"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end our skills -->
+    <!-- start our gallary -->
+    <div class="gallary" id="gallary">
+        <div class="container">
+            <h2>our gallary</h2>
+            <div class="img-box">
+                <img src="image/gallery-01.png" alt="img one">
+                <img src="image/gallery-02.png" alt="img two">
+                <img src="image/gallery-04.png" alt="img three">
+                <img src="image/gallery-03.png" alt="img four">
+                <img src="image/gallery-05.png" alt="img five">
+                <img src="image/gallery-06.png" alt="">
+                <img src="image/features-01.jpg" alt="">
+                <img src="image/features-02.jpg" alt="">
+                <img src="image/features-03.jpg" alt="">
+                <img src="image/stats.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- end our gallary -->
+    <!-- start time line -->
+    <div class="time-line" id="timeline">
+        <div class="container">
+            <div class="timeline-content">
+                <div class="year"></div>
+                <div class="left">
+                    <div class="content">
+                        <h3>testing heading</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam iste veniam voluptatum? Ratione modi nesciunt animi maiores, repudiandae eveniet corrupti veniam cupiditate harum sit illum omnis qui iusto voluptatibus minus.</p>
+                    </div>
+                </div>
+                <div class="clear-flout"></div>
+                <div class="right">
+                    <div class="content">
+                        <h3>testing heading</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam iste veniam voluptatum? Ratione modi nesciunt animi maiores, repudiandae eveniet corrupti veniam cupiditate harum sit illum omnis qui iusto voluptatibus minus.</p>
+                    </div>
+                </div>
+                <div class="clear-flout"></div>
+                <div class="year">2023</div>
+                <div class="left">
+                    <div class="content">
+                        <h3>testing heading</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam iste veniam voluptatum? Ratione modi nesciunt animi maiores, repudiandae eveniet corrupti veniam cupiditate harum sit illum omnis qui iusto voluptatibus minus.</p>
+                    </div>
+                </div>
+                <div class="right clear-flout">
+                    <div class="content">
+                        <h3>testing heading</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam iste veniam voluptatum? Ratione modi nesciunt animi maiores, repudiandae eveniet corrupti veniam cupiditate harum sit illum omnis qui iusto voluptatibus minus.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end time line -->
+    <!-- start our features -->
+    <div class="features" id="features">
+        <h3>our features</h3>
+        <div class="container">
+            <div class="box">
+                <img src="image/wallpaperbetter(1).jpg" alt="">
+                <h4>development</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque, animi.</p>
+            </div>
+            <div class="box">
+                <img src="image/wallpaperbetter(2).jpg" alt="">
+                <h4>design</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque, animi.</p>
+            </div>
+            <div class="box">
+                <img src="image/wallpaperbetter(3).jpg" alt="">
+                <h4>node.js</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque, animi.</p>
+            </div>
+            <div class="box">
+                <img src="image/wallpaperbetter.com_1920x1080(1).jpg" alt="">
+                <h4>backend</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque, animi.</p>
+            </div>
+            <div class="box">
+                <img src="image/wallpaperbetter.com_1920x1080(2).jpg" alt="">
+                <h4>frontend</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque, animi.</p>
+            </div>
+            <div class="box">
+                <img src="image/wallpaperbetter.com_1920x1080.jpg" alt="">
+                <h4>ui ux</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque, animi.</p>
+            </div>
+        </div>
+    </div>
+    <!-- end our features -->
+    <!-- start testimonials -->
+    <div class="testimonials" id="testimonials">
+        <h2>testimonials</h2>
+        <div class="container">
+            <div class="box">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nam, consequatur nostrum dicta doloribus atque vitae?</p>
+                <div class="info">
+                    <img src="image/avatar-01.png" alt="">
+                    <h4>abdulla</h4>
+                    <p>CEO at company</p>
+                </div>
+            </div>
+            <div class="box">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nam, consequatur nostrum dicta doloribus atque vitae?</p>
+                <div class="info">
+                    <img src="image/avatar-02.png" alt="">
+                    <h4>ahmed</h4>
+                    <p>at desgin is very good</p>
+                </div>
+            </div>
+            <div class="box">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nam, consequatur nostrum dicta doloribus atque vitae?</p>
+                <div class="info">
+                    <img src="image/avatar-03.png" alt="">
+                    <h4>omar</h4>
+                    <p>the frontend is perfect</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    <!-- end testimonials -->
+    <!-- start contact us  -->
+    <div class="contact">
+        <div class="overlay"></div>
+        <div class="container">
+            <h2>contact us</h2>
+            <form action="">
+                <div class="left">
+                    <input type="text" placeholder="your name" name="username">
+                    <input type="text" placeholder="your phone number" name="phone">
+                    <input type="email" placeholder="your email" name="email">
+                    <input type="text" placeholder="subject" name="subject">
+                </div>
+                <div class="right">
+                    <textarea placeholder="your messege" name="messege" id=""></textarea>
+                    <input type="submit" value="send">
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- end contact us  -->
+    <!-- start footer -->
+    <div class="footer">creat with love abdulla ayman</div>
+    <!-- end footer -->
+    <script src="javascript/script.js"></script>
+</body>
+</html>
